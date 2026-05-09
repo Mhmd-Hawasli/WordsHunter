@@ -1,0 +1,217 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "M:\\_Project\\Mix\\WordsHunter\\WordsHunter_Backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{01186E41-12DF-4169-B87F-05B9B4D4FAA7}|WordsHunter.API\\WordsHunter.API.csproj|m:\\_project\\mix\\wordshunter\\wordshunter_backend\\wordshunter.api\\wordshunter.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{01186E41-12DF-4169-B87F-05B9B4D4FAA7}|WordsHunter.API\\WordsHunter.API.csproj|solutionrelative:wordshunter.api\\wordshunter.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CD6EDF0-2DA6-4D9A-A174-B05C93EA9EDD}|WordsHunter.Infrastructure\\WordsHunter.Infrastructure.csproj|m:\\_project\\mix\\wordshunter\\wordshunter_backend\\wordshunter.infrastructure\\migration.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{7CD6EDF0-2DA6-4D9A-A174-B05C93EA9EDD}|WordsHunter.Infrastructure\\WordsHunter.Infrastructure.csproj|solutionrelative:wordshunter.infrastructure\\migration.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CD6EDF0-2DA6-4D9A-A174-B05C93EA9EDD}|WordsHunter.Infrastructure\\WordsHunter.Infrastructure.csproj|m:\\_project\\mix\\wordshunter\\wordshunter_backend\\wordshunter.infrastructure\\wordshunter.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7CD6EDF0-2DA6-4D9A-A174-B05C93EA9EDD}|WordsHunter.Infrastructure\\WordsHunter.Infrastructure.csproj|solutionrelative:wordshunter.infrastructure\\wordshunter.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|WordsHunter.Application\\WordsHunter.Application.csproj|m:\\_project\\mix\\wordshunter\\wordshunter_backend\\wordshunter.application\\wordshunter.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|WordsHunter.Application\\WordsHunter.Application.csproj|solutionrelative:wordshunter.application\\wordshunter.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01186E41-12DF-4169-B87F-05B9B4D4FAA7}|WordsHunter.API\\WordsHunter.API.csproj|m:\\_project\\mix\\wordshunter\\wordshunter_backend\\wordshunter.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{01186E41-12DF-4169-B87F-05B9B4D4FAA7}|WordsHunter.API\\WordsHunter.API.csproj|solutionrelative:wordshunter.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43058328-B083-483B-9D73-12537384B20A}|WordsHunter.Domain\\WordsHunter.Domain.csproj|m:\\_project\\mix\\wordshunter\\wordshunter_backend\\wordshunter.domain\\wordshunter.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{43058328-B083-483B-9D73-12537384B20A}|WordsHunter.Domain\\WordsHunter.Domain.csproj|solutionrelative:wordshunter.domain\\wordshunter.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01186E41-12DF-4169-B87F-05B9B4D4FAA7}|WordsHunter.API\\WordsHunter.API.csproj|m:\\_project\\mix\\wordshunter\\wordshunter_backend\\wordshunter.api\\common\\swagger\\swaggerconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01186E41-12DF-4169-B87F-05B9B4D4FAA7}|WordsHunter.API\\WordsHunter.API.csproj|solutionrelative:wordshunter.api\\common\\swagger\\swaggerconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01186E41-12DF-4169-B87F-05B9B4D4FAA7}|WordsHunter.API\\WordsHunter.API.csproj|m:\\_project\\mix\\wordshunter\\wordshunter_backend\\wordshunter.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01186E41-12DF-4169-B87F-05B9B4D4FAA7}|WordsHunter.API\\WordsHunter.API.csproj|solutionrelative:wordshunter.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01186E41-12DF-4169-B87F-05B9B4D4FAA7}|WordsHunter.API\\WordsHunter.API.csproj|m:\\_project\\mix\\wordshunter\\wordshunter_backend\\wordshunter.api\\controllers\\_testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01186E41-12DF-4169-B87F-05B9B4D4FAA7}|WordsHunter.API\\WordsHunter.API.csproj|solutionrelative:wordshunter.api\\controllers\\_testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Migration.txt",
+              "DocumentMoniker": "M:\\_Project\\Mix\\WordsHunter\\WordsHunter_Backend\\WordsHunter.Infrastructure\\Migration.txt",
+              "RelativeDocumentMoniker": "WordsHunter.Infrastructure\\Migration.txt",
+              "ToolTip": "M:\\_Project\\Mix\\WordsHunter\\WordsHunter_Backend\\WordsHunter.Infrastructure\\Migration.txt",
+              "RelativeToolTip": "WordsHunter.Infrastructure\\Migration.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAACZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-02-20T03:43:34.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WordsHunter.Application",
+              "DocumentMoniker": "M:\\_Project\\Mix\\WordsHunter\\WordsHunter_Backend\\WordsHunter.Application\\WordsHunter.Application.csproj",
+              "RelativeDocumentMoniker": "WordsHunter.Application\\WordsHunter.Application.csproj",
+              "ToolTip": "M:\\_Project\\Mix\\WordsHunter\\WordsHunter_Backend\\WordsHunter.Application\\WordsHunter.Application.csproj",
+              "RelativeToolTip": "WordsHunter.Application\\WordsHunter.Application.csproj",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwBEAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-20T03:29:09.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WordsHunter.Infrastructure",
+              "DocumentMoniker": "M:\\_Project\\Mix\\WordsHunter\\WordsHunter_Backend\\WordsHunter.Infrastructure\\WordsHunter.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "WordsHunter.Infrastructure\\WordsHunter.Infrastructure.csproj",
+              "ToolTip": "M:\\_Project\\Mix\\WordsHunter\\WordsHunter_Backend\\WordsHunter.Infrastructure\\WordsHunter.Infrastructure.csproj",
+              "RelativeToolTip": "WordsHunter.Infrastructure\\WordsHunter.Infrastructure.csproj",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAtwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-20T03:29:17.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WordsHunter.API",
+              "DocumentMoniker": "M:\\_Project\\Mix\\WordsHunter\\WordsHunter_Backend\\WordsHunter.API\\WordsHunter.API.csproj",
+              "RelativeDocumentMoniker": "WordsHunter.API\\WordsHunter.API.csproj",
+              "ToolTip": "M:\\_Project\\Mix\\WordsHunter\\WordsHunter_Backend\\WordsHunter.API\\WordsHunter.API.csproj",
+              "RelativeToolTip": "WordsHunter.API\\WordsHunter.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-20T03:28:51.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "M:\\_Project\\Mix\\WordsHunter\\WordsHunter_Backend\\WordsHunter.API\\Program.cs",
+              "RelativeDocumentMoniker": "WordsHunter.API\\Program.cs",
+              "ToolTip": "M:\\_Project\\Mix\\WordsHunter\\WordsHunter_Backend\\WordsHunter.API\\Program.cs",
+              "RelativeToolTip": "WordsHunter.API\\Program.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAAAHQAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T03:33:08.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SwaggerConfig.cs",
+              "DocumentMoniker": "M:\\_Project\\Mix\\WordsHunter\\WordsHunter_Backend\\WordsHunter.API\\Common\\Swagger\\SwaggerConfig.cs",
+              "RelativeDocumentMoniker": "WordsHunter.API\\Common\\Swagger\\SwaggerConfig.cs",
+              "ToolTip": "M:\\_Project\\Mix\\WordsHunter\\WordsHunter_Backend\\WordsHunter.API\\Common\\Swagger\\SwaggerConfig.cs",
+              "RelativeToolTip": "WordsHunter.API\\Common\\Swagger\\SwaggerConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T03:33:15.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "M:\\_Project\\Mix\\WordsHunter\\WordsHunter_Backend\\WordsHunter.API\\appsettings.json",
+              "RelativeDocumentMoniker": "WordsHunter.API\\appsettings.json",
+              "ToolTip": "M:\\_Project\\Mix\\WordsHunter\\WordsHunter_Backend\\WordsHunter.API\\appsettings.json",
+              "RelativeToolTip": "WordsHunter.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-20T03:32:59.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WordsHunter.Domain",
+              "DocumentMoniker": "M:\\_Project\\Mix\\WordsHunter\\WordsHunter_Backend\\WordsHunter.Domain\\WordsHunter.Domain.csproj",
+              "RelativeDocumentMoniker": "WordsHunter.Domain\\WordsHunter.Domain.csproj",
+              "ToolTip": "M:\\_Project\\Mix\\WordsHunter\\WordsHunter_Backend\\WordsHunter.Domain\\WordsHunter.Domain.csproj",
+              "RelativeToolTip": "WordsHunter.Domain\\WordsHunter.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-20T03:34:46.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_TestController.cs",
+              "DocumentMoniker": "M:\\_Project\\Mix\\WordsHunter\\WordsHunter_Backend\\WordsHunter.API\\Controllers\\_TestController.cs",
+              "RelativeDocumentMoniker": "WordsHunter.API\\Controllers\\_TestController.cs",
+              "ToolTip": "M:\\_Project\\Mix\\WordsHunter\\WordsHunter_Backend\\WordsHunter.API\\Controllers\\_TestController.cs",
+              "RelativeToolTip": "WordsHunter.API\\Controllers\\_TestController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T03:30:20.127Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

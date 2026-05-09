@@ -1,0 +1,8 @@
+dotnet ef migrations add Create01 --project WordsHunter.Infrastructure/WordsHunter.Infrastructure.csproj --startup-project WordsHunter.API
+
+
+dotnet ef database update --project WordsHunter.Infrastructure/WordsHunter.Infrastructure.csproj --startup-project WordsHunter.API/WordsHunter.API.csproj
+
+
+vecy ahta linh rrvs 
+

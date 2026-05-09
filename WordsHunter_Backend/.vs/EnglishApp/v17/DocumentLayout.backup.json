@@ -1,0 +1,477 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{01186E41-12DF-4169-B87F-05B9B4D4FAA7}|EnglishApp.API\\EnglishApp.API.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{01186E41-12DF-4169-B87F-05B9B4D4FAA7}|EnglishApp.API\\EnglishApp.API.csproj|solutionrelative:englishapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01186E41-12DF-4169-B87F-05B9B4D4FAA7}|EnglishApp.API\\EnglishApp.API.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.api\\middlewares\\authenticationmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01186E41-12DF-4169-B87F-05B9B4D4FAA7}|EnglishApp.API\\EnglishApp.API.csproj|solutionrelative:englishapp.api\\middlewares\\authenticationmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|EnglishApp.Application\\EnglishApp.Application.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.application\\services\\dictionaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|EnglishApp.Application\\EnglishApp.Application.csproj|solutionrelative:englishapp.application\\services\\dictionaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CD6EDF0-2DA6-4D9A-A174-B05C93EA9EDD}|EnglishApp.Infrastructure\\EnglishApp.Infrastructure.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.infrastructure\\migration.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{7CD6EDF0-2DA6-4D9A-A174-B05C93EA9EDD}|EnglishApp.Infrastructure\\EnglishApp.Infrastructure.csproj|solutionrelative:englishapp.infrastructure\\migration.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43058328-B083-483B-9D73-12537384B20A}|EnglishApp.Domain\\EnglishApp.Domain.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.domain\\entities\\wordconfidence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43058328-B083-483B-9D73-12537384B20A}|EnglishApp.Domain\\EnglishApp.Domain.csproj|solutionrelative:englishapp.domain\\entities\\wordconfidence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43058328-B083-483B-9D73-12537384B20A}|EnglishApp.Domain\\EnglishApp.Domain.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.domain\\entities\\worddetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43058328-B083-483B-9D73-12537384B20A}|EnglishApp.Domain\\EnglishApp.Domain.csproj|solutionrelative:englishapp.domain\\entities\\worddetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43058328-B083-483B-9D73-12537384B20A}|EnglishApp.Domain\\EnglishApp.Domain.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.domain\\entities\\word.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43058328-B083-483B-9D73-12537384B20A}|EnglishApp.Domain\\EnglishApp.Domain.csproj|solutionrelative:englishapp.domain\\entities\\word.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43058328-B083-483B-9D73-12537384B20A}|EnglishApp.Domain\\EnglishApp.Domain.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.domain\\entities\\verificationcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43058328-B083-483B-9D73-12537384B20A}|EnglishApp.Domain\\EnglishApp.Domain.csproj|solutionrelative:englishapp.domain\\entities\\verificationcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43058328-B083-483B-9D73-12537384B20A}|EnglishApp.Domain\\EnglishApp.Domain.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.domain\\entities\\usertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43058328-B083-483B-9D73-12537384B20A}|EnglishApp.Domain\\EnglishApp.Domain.csproj|solutionrelative:englishapp.domain\\entities\\usertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43058328-B083-483B-9D73-12537384B20A}|EnglishApp.Domain\\EnglishApp.Domain.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.domain\\entities\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43058328-B083-483B-9D73-12537384B20A}|EnglishApp.Domain\\EnglishApp.Domain.csproj|solutionrelative:englishapp.domain\\entities\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43058328-B083-483B-9D73-12537384B20A}|EnglishApp.Domain\\EnglishApp.Domain.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.domain\\entities\\userdictionary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43058328-B083-483B-9D73-12537384B20A}|EnglishApp.Domain\\EnglishApp.Domain.csproj|solutionrelative:englishapp.domain\\entities\\userdictionary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43058328-B083-483B-9D73-12537384B20A}|EnglishApp.Domain\\EnglishApp.Domain.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43058328-B083-483B-9D73-12537384B20A}|EnglishApp.Domain\\EnglishApp.Domain.csproj|solutionrelative:englishapp.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43058328-B083-483B-9D73-12537384B20A}|EnglishApp.Domain\\EnglishApp.Domain.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.domain\\entities\\reviewhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43058328-B083-483B-9D73-12537384B20A}|EnglishApp.Domain\\EnglishApp.Domain.csproj|solutionrelative:englishapp.domain\\entities\\reviewhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|EnglishApp.Application\\EnglishApp.Application.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.application\\dtos\\dictionarydto\\dictionaryrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|EnglishApp.Application\\EnglishApp.Application.csproj|solutionrelative:englishapp.application\\dtos\\dictionarydto\\dictionaryrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|EnglishApp.Application\\EnglishApp.Application.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.application\\common\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|EnglishApp.Application\\EnglishApp.Application.csproj|solutionrelative:englishapp.application\\common\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|EnglishApp.Application\\EnglishApp.Application.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|EnglishApp.Application\\EnglishApp.Application.csproj|solutionrelative:englishapp.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|EnglishApp.Application\\EnglishApp.Application.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.application\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|EnglishApp.Application\\EnglishApp.Application.csproj|solutionrelative:englishapp.application\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|EnglishApp.Application\\EnglishApp.Application.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|EnglishApp.Application\\EnglishApp.Application.csproj|solutionrelative:englishapp.application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|EnglishApp.Application\\EnglishApp.Application.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.application\\services\\userasownerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|EnglishApp.Application\\EnglishApp.Application.csproj|solutionrelative:englishapp.application\\services\\userasownerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CD6EDF0-2DA6-4D9A-A174-B05C93EA9EDD}|EnglishApp.Infrastructure\\EnglishApp.Infrastructure.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.infrastructure\\implementations\\persistence\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CD6EDF0-2DA6-4D9A-A174-B05C93EA9EDD}|EnglishApp.Infrastructure\\EnglishApp.Infrastructure.csproj|solutionrelative:englishapp.infrastructure\\implementations\\persistence\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|EnglishApp.Application\\EnglishApp.Application.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.application\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|EnglishApp.Application\\EnglishApp.Application.csproj|solutionrelative:englishapp.application\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CD6EDF0-2DA6-4D9A-A174-B05C93EA9EDD}|EnglishApp.Infrastructure\\EnglishApp.Infrastructure.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.infrastructure\\implementations\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CD6EDF0-2DA6-4D9A-A174-B05C93EA9EDD}|EnglishApp.Infrastructure\\EnglishApp.Infrastructure.csproj|solutionrelative:englishapp.infrastructure\\implementations\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|EnglishApp.Application\\EnglishApp.Application.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.application\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|EnglishApp.Application\\EnglishApp.Application.csproj|solutionrelative:englishapp.application\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|EnglishApp.Application\\EnglishApp.Application.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.application\\interfaces\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|EnglishApp.Application\\EnglishApp.Application.csproj|solutionrelative:englishapp.application\\interfaces\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|EnglishApp.Application\\EnglishApp.Application.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.application\\interfaces\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|EnglishApp.Application\\EnglishApp.Application.csproj|solutionrelative:englishapp.application\\interfaces\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CD6EDF0-2DA6-4D9A-A174-B05C93EA9EDD}|EnglishApp.Infrastructure\\EnglishApp.Infrastructure.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.infrastructure\\englishapp.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7CD6EDF0-2DA6-4D9A-A174-B05C93EA9EDD}|EnglishApp.Infrastructure\\EnglishApp.Infrastructure.csproj|solutionrelative:englishapp.infrastructure\\englishapp.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|EnglishApp.Application\\EnglishApp.Application.csproj|m:\\_project\\asp.net\\englishapp_backend\\englishapp.application\\common\\requests\\changestatusquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92AA5A1-FA5E-4BB3-9431-7D16170AAE43}|EnglishApp.Application\\EnglishApp.Application.csproj|solutionrelative:englishapp.application\\common\\requests\\changestatusquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|M:\\_Project\\Mix\\TrackIt\\EnglishApp_Backend\\EnglishApp.API\\Middlewares\\JwtValidationMiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Infrastructure\\Implementations\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "EnglishApp.Infrastructure\\Implementations\\Persistence\\AppDbContext.cs",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Infrastructure\\Implementations\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "EnglishApp.Infrastructure\\Implementations\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T10:39:12.691Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.API\\appsettings.json",
+              "RelativeDocumentMoniker": "EnglishApp.API\\appsettings.json",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.API\\appsettings.json",
+              "RelativeToolTip": "EnglishApp.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-31T12:36:45.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "JwtValidationMiddleware.cs",
+              "DocumentMoniker": "M:\\_Project\\Mix\\TrackIt\\EnglishApp_Backend\\EnglishApp.API\\Middlewares\\JwtValidationMiddleware.cs",
+              "RelativeDocumentMoniker": "..\\..\\Mix\\TrackIt\\EnglishApp_Backend\\EnglishApp.API\\Middlewares\\JwtValidationMiddleware.cs",
+              "ToolTip": "M:\\_Project\\Mix\\TrackIt\\EnglishApp_Backend\\EnglishApp.API\\Middlewares\\JwtValidationMiddleware.cs",
+              "RelativeToolTip": "..\\..\\Mix\\TrackIt\\EnglishApp_Backend\\EnglishApp.API\\Middlewares\\JwtValidationMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T12:36:43.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthenticationMiddleware.cs",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.API\\Middlewares\\AuthenticationMiddleware.cs",
+              "RelativeDocumentMoniker": "EnglishApp.API\\Middlewares\\AuthenticationMiddleware.cs",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.API\\Middlewares\\AuthenticationMiddleware.cs",
+              "RelativeToolTip": "EnglishApp.API\\Middlewares\\AuthenticationMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T08:41:40.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Word.cs",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Domain\\Entities\\Word.cs",
+              "RelativeDocumentMoniker": "EnglishApp.Domain\\Entities\\Word.cs",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Domain\\Entities\\Word.cs",
+              "RelativeToolTip": "EnglishApp.Domain\\Entities\\Word.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAhwCAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T10:39:53.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VerificationCode.cs",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Domain\\Entities\\VerificationCode.cs",
+              "RelativeDocumentMoniker": "EnglishApp.Domain\\Entities\\VerificationCode.cs",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Domain\\Entities\\VerificationCode.cs",
+              "RelativeToolTip": "EnglishApp.Domain\\Entities\\VerificationCode.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAWwCQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T10:40:42.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WordConfidence.cs",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Domain\\Entities\\WordConfidence.cs",
+              "RelativeDocumentMoniker": "EnglishApp.Domain\\Entities\\WordConfidence.cs",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Domain\\Entities\\WordConfidence.cs",
+              "RelativeToolTip": "EnglishApp.Domain\\Entities\\WordConfidence.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAlwBUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T10:40:00.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WordDetail.cs",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Domain\\Entities\\WordDetail.cs",
+              "RelativeDocumentMoniker": "EnglishApp.Domain\\Entities\\WordDetail.cs",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Domain\\Entities\\WordDetail.cs",
+              "RelativeToolTip": "EnglishApp.Domain\\Entities\\WordDetail.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T10:40:08.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DictionaryService.cs",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Application\\Services\\DictionaryService.cs",
+              "RelativeDocumentMoniker": "EnglishApp.Application\\Services\\DictionaryService.cs",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Application\\Services\\DictionaryService.cs",
+              "RelativeToolTip": "EnglishApp.Application\\Services\\DictionaryService.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAUwBkAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T11:15:58.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Migration.txt",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Infrastructure\\Migration.txt",
+              "RelativeDocumentMoniker": "EnglishApp.Infrastructure\\Migration.txt",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Infrastructure\\Migration.txt",
+              "RelativeToolTip": "EnglishApp.Infrastructure\\Migration.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-10-24T10:37:27.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserType.cs",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Domain\\Entities\\UserType.cs",
+              "RelativeDocumentMoniker": "EnglishApp.Domain\\Entities\\UserType.cs",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Domain\\Entities\\UserType.cs",
+              "RelativeToolTip": "EnglishApp.Domain\\Entities\\UserType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T10:40:37.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserSession.cs",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Domain\\Entities\\UserSession.cs",
+              "RelativeDocumentMoniker": "EnglishApp.Domain\\Entities\\UserSession.cs",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Domain\\Entities\\UserSession.cs",
+              "RelativeToolTip": "EnglishApp.Domain\\Entities\\UserSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T10:40:30.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserDictionary.cs",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Domain\\Entities\\UserDictionary.cs",
+              "RelativeDocumentMoniker": "EnglishApp.Domain\\Entities\\UserDictionary.cs",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Domain\\Entities\\UserDictionary.cs",
+              "RelativeToolTip": "EnglishApp.Domain\\Entities\\UserDictionary.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T10:39:38.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "EnglishApp.Domain\\Entities\\User.cs",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "EnglishApp.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAArwB4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T10:40:23.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ReviewHistory.cs",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Domain\\Entities\\ReviewHistory.cs",
+              "RelativeDocumentMoniker": "EnglishApp.Domain\\Entities\\ReviewHistory.cs",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Domain\\Entities\\ReviewHistory.cs",
+              "RelativeToolTip": "EnglishApp.Domain\\Entities\\ReviewHistory.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAMwAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T10:40:18.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DictionaryRequest.cs",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Application\\DTOs\\DictionaryDto\\DictionaryRequest.cs",
+              "RelativeDocumentMoniker": "EnglishApp.Application\\DTOs\\DictionaryDto\\DictionaryRequest.cs",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Application\\DTOs\\DictionaryDto\\DictionaryRequest.cs",
+              "RelativeToolTip": "EnglishApp.Application\\DTOs\\DictionaryDto\\DictionaryRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T11:16:58.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Application\\Common\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "EnglishApp.Application\\Common\\ApiResponse.cs",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Application\\Common\\ApiResponse.cs",
+              "RelativeToolTip": "EnglishApp.Application\\Common\\ApiResponse.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAQwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T11:37:25.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "EnglishApp.Application\\Services\\AuthService.cs",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "EnglishApp.Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T10:54:15.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserAsOwnerService.cs",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Application\\Services\\UserAsOwnerService.cs",
+              "RelativeDocumentMoniker": "EnglishApp.Application\\Services\\UserAsOwnerService.cs",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Application\\Services\\UserAsOwnerService.cs",
+              "RelativeToolTip": "EnglishApp.Application\\Services\\UserAsOwnerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T11:16:03.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Application\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "EnglishApp.Application\\Services\\UserService.cs",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Application\\Services\\UserService.cs",
+              "RelativeToolTip": "EnglishApp.Application\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T11:16:06.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Application\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "EnglishApp.Application\\Services\\TokenService.cs",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Application\\Services\\TokenService.cs",
+              "RelativeToolTip": "EnglishApp.Application\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T11:16:11.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Infrastructure\\Implementations\\Persistence\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "EnglishApp.Infrastructure\\Implementations\\Persistence\\UnitOfWork.cs",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Infrastructure\\Implementations\\Persistence\\UnitOfWork.cs",
+              "RelativeToolTip": "EnglishApp.Infrastructure\\Implementations\\Persistence\\UnitOfWork.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAxwEAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T10:59:57.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Application\\Interfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "EnglishApp.Application\\Interfaces\\IUnitOfWork.cs",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Application\\Interfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "EnglishApp.Application\\Interfaces\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAcwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T11:02:04.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Application\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "EnglishApp.Application\\Services\\EmailService.cs",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Application\\Services\\EmailService.cs",
+              "RelativeToolTip": "EnglishApp.Application\\Services\\EmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T10:54:20.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Application\\Interfaces\\Services\\IEmailService.cs",
+              "RelativeDocumentMoniker": "EnglishApp.Application\\Interfaces\\Services\\IEmailService.cs",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Application\\Interfaces\\Services\\IEmailService.cs",
+              "RelativeToolTip": "EnglishApp.Application\\Interfaces\\Services\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T10:55:46.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Application\\Interfaces\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "EnglishApp.Application\\Interfaces\\Services\\IAuthService.cs",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Application\\Interfaces\\Services\\IAuthService.cs",
+              "RelativeToolTip": "EnglishApp.Application\\Interfaces\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T10:54:11.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EnglishApp.Infrastructure.csproj",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Infrastructure\\EnglishApp.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "EnglishApp.Infrastructure\\EnglishApp.Infrastructure.csproj",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Infrastructure\\EnglishApp.Infrastructure.csproj",
+              "RelativeToolTip": "EnglishApp.Infrastructure\\EnglishApp.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-24T10:37:46.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ChangeStatusQuery.cs",
+              "DocumentMoniker": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Application\\Common\\Requests\\ChangeStatusQuery.cs",
+              "RelativeDocumentMoniker": "EnglishApp.Application\\Common\\Requests\\ChangeStatusQuery.cs",
+              "ToolTip": "M:\\_Project\\Asp.net\\EnglishApp_Backend\\EnglishApp.Application\\Common\\Requests\\ChangeStatusQuery.cs",
+              "RelativeToolTip": "EnglishApp.Application\\Common\\Requests\\ChangeStatusQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T10:36:35.582Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

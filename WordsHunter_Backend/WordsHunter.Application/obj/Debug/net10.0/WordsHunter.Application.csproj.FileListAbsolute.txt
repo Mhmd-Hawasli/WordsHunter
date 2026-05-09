@@ -1,0 +1,15 @@
+M:\_Project\Mix\WordsHunter\WordsHunter_Backend\WordsHunter.Application\bin\Debug\net10.0\WordsHunter.Application.deps.json
+M:\_Project\Mix\WordsHunter\WordsHunter_Backend\WordsHunter.Application\bin\Debug\net10.0\WordsHunter.Application.dll
+M:\_Project\Mix\WordsHunter\WordsHunter_Backend\WordsHunter.Application\bin\Debug\net10.0\WordsHunter.Application.pdb
+M:\_Project\Mix\WordsHunter\WordsHunter_Backend\WordsHunter.Application\bin\Debug\net10.0\WordsHunter.Domain.dll
+M:\_Project\Mix\WordsHunter\WordsHunter_Backend\WordsHunter.Application\bin\Debug\net10.0\WordsHunter.Domain.pdb
+M:\_Project\Mix\WordsHunter\WordsHunter_Backend\WordsHunter.Application\obj\Debug\net10.0\WordsHunter.Application.csproj.AssemblyReference.cache
+M:\_Project\Mix\WordsHunter\WordsHunter_Backend\WordsHunter.Application\obj\Debug\net10.0\WordsHunter.Application.GeneratedMSBuildEditorConfig.editorconfig
+M:\_Project\Mix\WordsHunter\WordsHunter_Backend\WordsHunter.Application\obj\Debug\net10.0\WordsHunter.Application.AssemblyInfoInputs.cache
+M:\_Project\Mix\WordsHunter\WordsHunter_Backend\WordsHunter.Application\obj\Debug\net10.0\WordsHunter.Application.AssemblyInfo.cs
+M:\_Project\Mix\WordsHunter\WordsHunter_Backend\WordsHunter.Application\obj\Debug\net10.0\WordsHunter.Application.csproj.CoreCompileInputs.cache
+M:\_Project\Mix\WordsHunter\WordsHunter_Backend\WordsHunter.Application\obj\Debug\net10.0\WordsHun.733C6B64.Up2Date
+M:\_Project\Mix\WordsHunter\WordsHunter_Backend\WordsHunter.Application\obj\Debug\net10.0\WordsHunter.Application.dll
+M:\_Project\Mix\WordsHunter\WordsHunter_Backend\WordsHunter.Application\obj\Debug\net10.0\refint\WordsHunter.Application.dll
+M:\_Project\Mix\WordsHunter\WordsHunter_Backend\WordsHunter.Application\obj\Debug\net10.0\WordsHunter.Application.pdb
+M:\_Project\Mix\WordsHunter\WordsHunter_Backend\WordsHunter.Application\obj\Debug\net10.0\ref\WordsHunter.Application.dll

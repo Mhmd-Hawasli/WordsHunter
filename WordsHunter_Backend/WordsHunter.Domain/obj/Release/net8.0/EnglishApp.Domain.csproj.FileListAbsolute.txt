@@ -1,0 +1,12 @@
+C:\_Project\TrackIt\EnglishApp_Backend\EnglishApp.Domain\bin\Release\net8.0\EnglishApp.Domain.deps.json
+C:\_Project\TrackIt\EnglishApp_Backend\EnglishApp.Domain\bin\Release\net8.0\EnglishApp.Domain.dll
+C:\_Project\TrackIt\EnglishApp_Backend\EnglishApp.Domain\bin\Release\net8.0\EnglishApp.Domain.pdb
+C:\_Project\TrackIt\EnglishApp_Backend\EnglishApp.Domain\obj\Release\net8.0\EnglishApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\_Project\TrackIt\EnglishApp_Backend\EnglishApp.Domain\obj\Release\net8.0\EnglishApp.Domain.AssemblyInfoInputs.cache
+C:\_Project\TrackIt\EnglishApp_Backend\EnglishApp.Domain\obj\Release\net8.0\EnglishApp.Domain.AssemblyInfo.cs
+C:\_Project\TrackIt\EnglishApp_Backend\EnglishApp.Domain\obj\Release\net8.0\EnglishApp.Domain.csproj.CoreCompileInputs.cache
+C:\_Project\TrackIt\EnglishApp_Backend\EnglishApp.Domain\obj\Release\net8.0\EnglishApp.Domain.sourcelink.json
+C:\_Project\TrackIt\EnglishApp_Backend\EnglishApp.Domain\obj\Release\net8.0\EnglishApp.Domain.dll
+C:\_Project\TrackIt\EnglishApp_Backend\EnglishApp.Domain\obj\Release\net8.0\refint\EnglishApp.Domain.dll
+C:\_Project\TrackIt\EnglishApp_Backend\EnglishApp.Domain\obj\Release\net8.0\EnglishApp.Domain.pdb
+C:\_Project\TrackIt\EnglishApp_Backend\EnglishApp.Domain\obj\Release\net8.0\ref\EnglishApp.Domain.dll
